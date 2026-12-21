@@ -6,8 +6,7 @@ An interactive 4-page Power BI report that tracks revenue, profit, product perfo
 **Context:** Course project (DA08, DUA Edu)
 **Tools:** Power BI, DAX, Excel
 
-![Overview page](images/01-overview.png)
-
+01-overview.png.png
 ## Business questions
 
 - Are revenue and profit growing compared with last month and last year?
@@ -23,18 +22,16 @@ Revenue, cost of goods sold, gross profit and net profit, with monthly trends an
 ### 2. Sales Analysis
 Orders, average order value and revenue by store and sales channel.
 
-![Sales Analysis page](images/02-sales-analysis.png)
+02-sales-analysis.png.png
 
 ### 3. Product Analysis
 Best sellers and revenue by category, brand and product.
 
-![Product Analysis page](images/03-product-analysis.png)
-
+03-product-analysis.png.png
 ### 4. Operations & Service
 Shipping cost, order completion rate and customer ratings.
 
-![Operations & Service page](images/04-operations-service.png)
-
+04-operations-service.png.png
 ## Key insights (March 2026)
 
 | Finding | Suggested action |
@@ -61,8 +58,7 @@ The model is a star schema with one fact table and five dimensions:
 | `DimStore` | Store | `StoreID` |
 | `DimChannel` | Sales channel | `SalesChannel` |
 
-![Data model](images/05-data-model.png)
-
+05-data-model.png.png
 ## DAX examples
 
 Revenue counts completed orders only:
